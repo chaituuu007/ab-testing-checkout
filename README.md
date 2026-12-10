@@ -5,6 +5,11 @@
   <img src="assets/project-overview.svg" alt="ab testing checkout project overview" width="100%">
 </p>
 
+
+<p align="center">
+  <img src="assets/project-overview.svg" alt="ab testing checkout project overview" width="100%">
+</p>
+
 > Statistical analysis of a website checkout A/B experiment to determine whether a new checkout experience produces a statistically significant improvement in conversion rate.
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
